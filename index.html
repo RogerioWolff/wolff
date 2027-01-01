@@ -1,0 +1,45 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WOLFF – Controle Financeiro</title>
+<meta name="theme-color" content="#1f2a2e"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="WOLFF">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icons/180.png">
+<style>
+:root{--v:#137a46;--g:#1f2a2e;--l:#e4eae7;--m:#5d6e68}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+body{font:16px -apple-system,system-ui,"Segoe UI",sans-serif;background:#f3f6f4;color:var(--g);padding:calc(60px + env(safe-area-inset-top)) 0 calc(90px + env(safe-area-inset-bottom))}
+header,nav{position:fixed;left:0;right:0;z-index:2}
+header{top:0;background:var(--g);color:#fff;font-weight:800;padding:calc(18px + env(safe-area-inset-top)) 16px 14px}
+header span{font-weight:400;color:#9fb3ac;margin-left:8px;font-size:13px}
+main,main form,.card{display:grid;gap:12px;align-content:start;grid-template-columns:minmax(0,1fr)}
+main{max-width:680px;margin:auto;padding:14px}
+.card{background:#fff;border:1px solid var(--l);border-radius:16px;padding:14px}
+h2{font-size:17px}small{display:block;color:var(--m);font-size:13px}
+.visor{display:block;background:var(--g);color:#74e3a6;border-radius:14px;padding:18px 14px;text-align:right;font-size:clamp(30px,10vw,46px);font-weight:800;font-variant-numeric:tabular-nums}
+.visor small{color:#b9cbc4;font-weight:400}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.duo b{font-size:20px}
+label{display:grid;gap:4px;font-size:13px;color:var(--m)}
+input,select,textarea{width:100%;min-width:0;min-height:46px;font:16px inherit;font-family:inherit;padding:10px;border:1px solid #c6d2cd;border-radius:10px;background:#fff;color:var(--g)}
+button{font:inherit;font-size:14px;cursor:pointer;background:#eef3f1;color:var(--g);border:0;border-radius:9px;padding:9px 11px}
+.btn{display:block;background:var(--v);color:#fff;font-size:18px;font-weight:800;text-align:center;text-decoration:none;border-radius:14px;padding:17px}
+.teclas,.atalhos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.teclas button{font-size:24px;min-height:52px}
+.atalhos a{display:grid;justify-items:center;gap:6px;background:#fff;border:1px solid var(--l);border-radius:14px;padding:13px 4px;color:var(--g);text-decoration:none;font-size:13px;text-align:center}
+svg{width:24px;height:24px;fill:none;stroke:var(--v);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--l);padding:10px 0;overflow-wrap:anywhere}
+button.row{background:none;border-radius:0;width:100%;font-size:16px}
+.dir{text-align:right;flex:none;display:grid;gap:6px;justify-items:end}.dir span{display:flex;gap:6px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:14px}.bar i{display:block;width:100%;height:9px;background:var(--v);border-radius:5px;margin-top:3px}
+summary{border-top:1px solid var(--l);padding:10px 0;cursor:pointer}
+.on{background:var(--v);color:#fff}.alerta{color:#b3261e}.vazio{color:var(--m)}
+nav{bottom:0;display:flex;background:#fff;border-top:1px solid var(--l);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav a{flex:1;display:grid;justify-items:center;font-size:12px;color:var(--m);text-decoration:none;gap:2px}
+nav a.at{color:var(--v);font-weight:700}
+nav a[href="#novo"] svg{background:var(--v);stroke:#fff;width:46px;height:46px;border-radius:50%;padding:10px;margin-top:-20px}
+#aviso{position:fixed;left:16px;right:16px;top:calc(70px + env(safe-area-inset-top));background:var(--v);color:#fff;padding:14px;border-radius:12px;text-align:center;z-index:3;display:none}#aviso.on{display:block}
+.pilha{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+input[type=date],input[type=month]{-webkit-appearance:none;appearance:none}
+#f{display:flex;flex-direction:column}#f .btn{position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));box-shadow:0 0 0 5px #fff}
+</style></head><body>
+<header>WOLFF<span>Controle financeiro</span></header><main id="app"></main><nav></nav><div id="aviso" role="status"></div>
+<script src="app.js"></script></body></html>
